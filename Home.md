@@ -1,0 +1,9 @@
+![](https://i.imgur.com/y2ewllZ.png)
+
+# Touhou GTA: III Era
+
+Touhou GTA: III Era es un grupo de modificaciones para los juegos Grand Theft Auto III / Vice City / San Andreas que introducen cambios principalmente en su modo historia, conteniendo nuevas misiones y personajes pertenecientes a la serie de videojuegos [Touhou Project](https://es.wikipedia.org/wiki/Touhou_Project). Aunque el juego se desarrolle en los ambientes propios de Grand Theft Auto, no pretende ser un cruce entre los dos mundos, por lo que no se verá a ninguno de los personajes de Rockstar en el juego (a menos que sean solo simples "cameos"), sino simplemente un fanwork más de Touhou (así como los hay basados en Super Mario, Castlevania, Pokemon, entre otros), pero que integra la dinámica y la jugabilidad de los juegos de GTA.
+
+La historia de 2hu GTA III / VC / SA estarán interconectadas, así como los archivos de progresos que haga el jugador sobre éstos, es decir, si avanzas en uno de los 3, puedes exportar esos datos hacia los otros 2 juegos. Aunque GTAIII y VC serán únicamente opcionales, ya que en ellos se desarrollará un demo, y el verdadero juego donde se desarrollará todo es en el SA. Se desea que las modificaciones sobre éste integren los mapas de los 3 juegos, y permitan al jugador viajar a Liberty City, Vice City y San Andreas dentro del motor del SA, y en el peor de los casos (asumiendo que no se pueda o que los conocimientos requeridos para lograr ésto sean demasiado altos) habrá 3 instalaciones de GTASA, cada uno con un mapa distinto y los 3 compartirán partida salvada.
+
+Touhou GTA: III Era tiene 2 modos de juego: un modo historia que posee características lineales (está presideñado para que siempre hagas el mismo recorrido), y otro más libre lleno de eventos aleatorios que dará al jugador más libertad para hacer lo que desee dentro de una gama lo más amplia posible de opciones. Este último modo integrará muchas características de un juego RPG.
