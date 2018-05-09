@@ -1,4 +1,4 @@
-![](https://i.imgur.com/y2ewllZ.png)
+![](https://i.imgur.com/aB5oWAg.png)
 
 # Touhou GTA: III Era
 
