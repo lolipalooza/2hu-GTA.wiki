@@ -1,0 +1,42 @@
+Possible game structuring (Analysis)
+====================================
+
+There are two ways of developing 2hu GTA: III Era. One of them is deploying the game in the engined of the 3 GTA (3D era) PC games, which are: III/VC/SA. The second possibility is developing the game in just one engine: the SA, with all other games maps inside it.
+
+So, our objective here is setting a comparison between these two options.
+
+First of all, why unify all maps in SA Engine and not others? We may ask, but SA is the favourite for being the most complete and versatile engine available. You can fly high, you can swim, you can build stats. Besides, is the engine with most mods out there, and is the engine with most developed version of CLEO, so there shouldn't be discussion about SA being the prefered, even if VC and III could have best visual effects, in a certain way, effects abscent in SA engine, that no modder has ever tried to imitate, until present day. At least, there are mods to enhance SA graphics, like Silent Patch or SkyGFX.
+
+## All 3D era maps in SA engine
+
+### Advantages:
+
+- The most powerful advantage, or we could say, the **winning advantage**, is this: you don't need to switch games in order to switch cities, you can do it during the ingame time, and that could be the huge difference between joyness and frustration and lazyness. To this advantage we could join another one, who is nothing more than a mere consequence of this: manage save file data could be a lot more easy.
+
+- We count with all SA engine features: flying high, swim, stats, player.img possibilities, more CLEO support, more Mods availability.
+
+### Disadvantages:
+
+- Even with fabulous graphics improvement given by Silent Patch and SkyGFX, SA engine has IMO the worst sky between the 3 versions of RW engine, which gives an awful visual aspect to the game that makes me wish to use the another RW versions as base for my mod.
+
+- Work more on map conversion and revision, vehicle conversion and revision, timecyc conversion and revision, ped conversion and revision, animation conversion and revision, and all the imitating other games settings related stuff. But thanks to other moders work, we won't have to do all the work.
+
+## Deploy the game in the 3 RW engines (III / VC / SA)
+
+### Advantages
+
+- More beauty sky. 3 sky versions!!
+- Each engine has all its own stuff ready and in order (vehicles, peds, weapons, huds, animations, SFX, visuals, etc.)
+- Is already developed a mod for camera control with mouse in SA style! But is not finished and is buggy. But it's open source, meaning that i can try to fix it.
+
+### Disadvantages:
+
+- Work more on rigging lots of skins for each RW engine.
+- Work more (and suffer) in developing an unified save system that let us share data betwen the 3 games.
+- Turn off one game and start another just to switch between cities!
+
+## Stuff we previously considered a disadvantage and it isn't really
+
+- At begining, i thought unify 3 maps in one engine was more susceptible to bugs. And certainly we'll have to deal with bugs doing map conversion and inclusion, but every mod will be susceptible to bugs, even those in III/VC that let the user rotate camera with mouse in a SA way. So fuck it, we'll have to deal with bugs no matter the option we choose.
+
+The final question is: all stuff unified in SA or deploying everything in 3 engines? Can we agree best option is first one?
