@@ -42,4 +42,5 @@ First of all, why unify all maps in SA version of RW Engine and not other? We ma
 
 - At begining, i thought unify 3 maps in one engine was more susceptible to bugs and unstability. And certainly we'll have to deal with those doing map conversion and inclusion, but every mod will be susceptible to bugs and unstability, even those in III/VC that let the user rotate camera with mouse in a SA way. So f*ck it, we'll have to deal with bugs and unstability no matter the option we choose.
 
+# Conclusion
 The final question is: all stuff unified in SA or deploying everything in 3 engines? Can we agree best option is first one? The visual settings on III/VC is something i'm gonna miss, but i think united maps in one game is an advantage hard to overcome. So f*ck it. Unified maps then....
