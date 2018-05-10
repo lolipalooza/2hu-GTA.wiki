@@ -21,7 +21,7 @@ First of all, why unify all maps in SA version of RW Engine and not other? We ma
 
 - Work more on map conversion and revision, vehicle conversion and revision, timecyc conversion and revision, ped conversion and revision, animation conversion and revision, and all the imitating other games settings related stuff. But thanks to other moders work, we won't have to do all the work.
 
-## Deploy the game in the 3 RW engines (III / VC / SA)
+## Distributing the Gameplay and Storyline between the 3 RW engines (III / VC / SA)
 
 ### Advantages
 
