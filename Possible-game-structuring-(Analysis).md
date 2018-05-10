@@ -1,7 +1,7 @@
 Possible game structuring (Analysis)
 ====================================
 
-There are two ways of developing 2hu GTA: III Era. One of them is deploying the game in the engine of the 3 GTA (3D era) PC games, which are: III/VC/SA. The second possibility is developing the game in just one engine: the SA, with all other games maps inside it.
+There are two ways of developing 2hu GTA: III Era. One of them is deploying the game in the 3 Renderware GTA versions (3D era) PC games, which are: III/VC/SA. The second possibility is developing the game in just one engine: the SA, with all other games maps inside it.
 
 So, our objective here is setting a comparison between these two options.
 
