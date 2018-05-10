@@ -21,6 +21,8 @@ First of all, why unify all maps in SA version of RW Engine and not other? We ma
 
 - Work more on map conversion and revision, vehicle conversion and revision, timecyc conversion and revision, ped conversion and revision, animation conversion and revision, and all the imitating other games settings related stuff. But thanks to other moders work, we won't have to do all the work.
 
+- As we need limit adjusters to integrate 3 maps in one engine, we'll have to deal with my personal enemy number 1: unstability (random crashes in the least expected moment).
+
 ## Distributing the Gameplay and Storyline between the 3 RW engines (III / VC / SA)
 
 ### Advantages
@@ -34,9 +36,10 @@ First of all, why unify all maps in SA version of RW Engine and not other? We ma
 - Work more on rigging lots of skins for each RW engine.
 - Work more (and suffer) in developing an unified save system that let us share data betwen the 3 games (Or simply forget about sharing progress data between 3 engines).
 - Turn off one game and start another just to switch between cities!
+- Wonderful SA-like mouse camera control brings unstability (random crashes).
 
 ## Stuff we previously considered a disadvantage and it isn't really
 
-- At begining, i thought unify 3 maps in one engine was more susceptible to bugs. And certainly we'll have to deal with bugs doing map conversion and inclusion, but every mod will be susceptible to bugs, even those in III/VC that let the user rotate camera with mouse in a SA way. So fuck it, we'll have to deal with bugs no matter the option we choose.
+- At begining, i thought unify 3 maps in one engine was more susceptible to bugs and unstability. And certainly we'll have to deal with those doing map conversion and inclusion, but every mod will be susceptible to bugs and unstability, even those in III/VC that let the user rotate camera with mouse in a SA way. So f*ck it, we'll have to deal with bugs and unstability no matter the option we choose.
 
-The final question is: all stuff unified in SA or deploying everything in 3 engines? Can we agree best option is first one?
+The final question is: all stuff unified in SA or deploying everything in 3 engines? Can we agree best option is first one? The visual settings on III/VC is something i'm gonna miss, but i think united maps in one game is an advantage hard to overcome. So f*ck it. Unified maps then....
