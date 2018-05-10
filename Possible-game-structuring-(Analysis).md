@@ -32,7 +32,7 @@ First of all, why unify all maps in SA version of RW Engine and not other? We ma
 ### Disadvantages:
 
 - Work more on rigging lots of skins for each RW engine.
-- Work more (and suffer) in developing an unified save system that let us share data betwen the 3 games.
+- Work more (and suffer) in developing an unified save system that let us share data betwen the 3 games (Or simply forget about sharing progress data between 3 engines).
 - Turn off one game and start another just to switch between cities!
 
 ## Stuff we previously considered a disadvantage and it isn't really
