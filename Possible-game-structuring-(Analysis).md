@@ -11,7 +11,7 @@ First of all, why unify all maps in SA version of RW Engine and not other? We ma
 
 ### Advantages:
 
-- The most powerful advantage, or we could say, the **winning advantage**, is this: you don't need to switch games in order to switch cities, you can do it during the ingame gameplay, and that could be the huge difference between joyness and frustration/lazyness. To this advantage we could join another one, who is nothing more than a mere consequence of this: manage save file data could be a lot easier.
+- The most powerful advantage, or we could say, the **winning advantage**, is this: you don't need to switch games in order to switch cities, you can do it during the gameplay, and that could be the huge difference between joyness and frustration/lazyness. To this advantage we could join another one, who is nothing more than a mere consequence of this: manage save file data could be a lot easier.
 
 - We count with all SA engine features: flying high, swim, stats, great vehicle and weapon variety, player.img possibilities, more CLEO and SCM support, more Mods availability.
 
