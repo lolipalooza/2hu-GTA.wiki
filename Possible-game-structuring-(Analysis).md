@@ -5,7 +5,7 @@ There are two ways of developing 2hu GTA: III Era. One of them is deploying the 
 
 So, our objective here is setting a comparison between these two options.
 
-First of all, why unify all maps in SA Engine and not others? We may ask, but SA is the favourite for being the most complete and versatile engine available. You can fly high, you can swim, you can build stats. Besides, is the engine with most mods out there, and is the engine with most developed version of CLEO, so there shouldn't be discussion about SA being the prefered, even if VC and III could have best visual effects, in a certain way, effects abscent in SA engine, that no modder has ever tried to imitate, until present day. At least, there are mods to enhance SA graphics, like Silent Patch or SkyGFX.
+First of all, why unify all maps in SA version of RW Engine and not other? We may ask, but SA is the favourite for being the most complete and versatile engine available. You can fly high, you can swim, you can build stats. Besides, is the engine with most mods out there, and is the engine with most developed version of CLEO, so there shouldn't be discussion about SA being the prefered, even if VC and III could have best visual effects, in a certain way, effects abscent in SA engine, that no modder has ever tried to imitate, until present day. At least, there are mods to enhance SA graphics, like Silent Patch or SkyGFX.
 
 ## All 3D era maps in SA engine
 
